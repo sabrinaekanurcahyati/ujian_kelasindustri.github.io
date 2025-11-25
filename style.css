@@ -1,0 +1,522 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #b3245a;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+
+/* WELCOME TEXT di HERO */
+.welcome-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #b33463; /* warna rose gelap */
+    background: rgba(255,255,255,0.6);
+    padding: 6px 14px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd6e6;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    background: #ffe4ec;
+    margin-top: 90px;
+}
+
+
+.hero-text {
+    width: 45%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #b3245a;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.btn {
+    background: #b3245a;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #e03b78;
+}
+
+/* HERO IMAGE */
+.hero-img {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-img img {
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+
+
+/* COLLECTION */
+.collection {
+    padding: 50px 40px;
+    text-align: center;
+    margin-top:50px;
+}
+
+.collection h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #b3245a;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+   
+}
+
+.card {
+    width: 260px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #535252;
+    
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+    color: #b3245a;
+}
+
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    background: #ffcce1;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: #b3245a;
+    font-weight: 600;
+}
+
+
+
+/* DETAIL PRODUK */
+.detail-produk {
+    padding: 60px;
+}
+
+.detail-box {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.detail-img {
+    width: 320px;
+    border-radius: 12px;
+}
+
+.detail-text h2 {
+    color: #b3245a;
+}
+
+.btn-beli {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #b3245a;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-kembali {
+    display: inline-block;
+    margin-top: 1px;
+    padding: 10px 20px;
+    background: #848484;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* CHECKOUT */
+.checkout {
+    padding: 60px;
+    text-align: center;
+}
+
+.form-box {
+    width: 350px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+/* SUKSES */
+.success {
+    text-align: center;
+    padding: 60px;
+}
+
+
+
+/* =========================
+   TESTIMONI PELANGGAN
+   ========================= */
+.testimoni {
+    background-color: #fff8f0; /* warna lembut */
+    border: 1px solid #6f6748; /* border emas */
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.testimoni h3 {
+    font-size: 1.2rem;
+    color: #b3245a; /* warna judul testimoni */
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.testimoni p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 5px 0;
+    color: #333;
+}
+
+.testimoni p:first-of-type {
+    font-size: 1.1rem;
+    color: #f1c40f; /* warna bintang emas */
+    margin-bottom: 5px;
+}
+
+.testimoni b {
+    color: #2c3e50;
+}
+
+
+
+/* CHECKOUT */
+.checkout {
+    padding: 60px;
+    text-align: center;
+}
+
+.form-box {
+    width: 350px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+
+
+/* SUKSES */
+.success {
+    text-align: center;
+    padding: 60px;
+}
+
+
+
+
+/* SEMBUNYIKAN SEMUA SECTION DETAIL, CHECKOUT, SUCCESS */
+.detail-produk,
+.checkout,
+.success {
+    display: none;
+}
+
+/* TAMPILKAN JIKA DIKLIK (href="#detail1" dll) */
+.detail-produk:target,
+.checkout:target,
+.success:target {
+    display: block;
+}
+
+/* COLLECTION SELALU TAMPIL */
+#collection {
+    display: block;
+}
+
+
+
+
+ /* BUTTON DETAIL */
+.btn-detail {
+    display: block;
+    margin-top: 15px;
+    background: #b3245a;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+.btn-detail:hover {
+    background: #e63e7c;
+    text-decoration: none;
+}
+
+
+/* Tombol kembali ke beranda */
+.back-home {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.back-home a {
+    text-decoration: none;
+    background: #cfcfcf;
+    color: #333;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background: #a5a5a5;
+}
+
+
+
+/* ABOUT PAGE */
+.about {
+    padding: 80px 40px;
+    background: #ffe4ec;
+}
+
+/* Bagian atas: Foto dan tentang */
+.about-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    margin-top: 80px;
+}
+
+.about-text p {
+    text-align:center;
+}
+
+.about-text {
+    max-width: 550px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    color: #b3245a;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Bagian bawah: Visi kiri, Misi kanan */
+.about-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Box visi & misi */
+.visi-box, .misi-box {
+    width: 48%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(127, 99, 99, 0.1);
+
+}
+
+.visi-box h3, .misi-box h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #91234b;
+}
+
+.misi-box ul {
+    padding-left: 20px;
+}
+
+.misi-box ul li {
+    margin-bottom: 8px;
+}
+
+/* Tombol */
+.btn-about {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 25px;
+    background: #b3245a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-about:hover {
+    background: #911c49;
+}
+
+
+
+
+
+
+
+/* --- Footer Styling --- */
+footer {
+    background-color: #a91e51; /* Warna gelap untuk kontras */
+    color: white;
+    padding: 40px 20px 10px; /* Padding atas, samping, bawah */
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around; /* Jarak antara kolom info */
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    flex-wrap: wrap; /* Agar responsif di layar kecil */
+    text-align: left;
+}
+
+.footer-info, .contact-info {
+    margin: 15px;
+    min-width: 250px;
+}
+
+.footer-info h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.contact-info h4 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #f990a4; /* Warna pink untuk judul kontak */
+}
+
+.contact-info p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.copyright {
+    border-top: 1px solid #444;
+    padding-top: 10px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px; 
+}
+
+
+
+
+
