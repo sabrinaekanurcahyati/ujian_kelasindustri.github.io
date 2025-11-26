@@ -7,7 +7,7 @@
 }
 
 /* NAVBAR */
-.navbar {
+.navbar{
     background: #b3245a;
     padding: 15px 40px;
     display: flex;
@@ -19,8 +19,6 @@
     width: 100%;
     z-index: 1000;
 }
-
-
 
 
 /* WELCOME TEXT di HERO */
@@ -37,10 +35,14 @@
 }
 
 
-.logo {
+.navbar-brand {
     font-size: 24px;
     font-weight: 700;
     color: #fff;
+    text-decoration: none;
+    list-style: none;
+    display:    flex;
+    gap: 10px;
 }
 
 .nav-links {
@@ -177,7 +179,7 @@
 
 /* DETAIL PRODUK */
 .detail-produk {
-    padding: 60px;
+    padding-bottom: 150px;
 }
 
 .detail-box {
@@ -188,8 +190,9 @@
 }
 
 .detail-img {
-    width: 320px;
+    width: 300px;
     border-radius: 12px;
+    margin-left: 20px;
 }
 
 .detail-text h2 {
@@ -553,6 +556,30 @@ footer {
     text-align: center;
     font-size: 0.9em;
 }
+
+.wa-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #848484;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.wa-button:hover {
+    background-color: #4d4d4d;
+}
+
+.wa-logo {
+    width: 20px;
+    height: 20px;
+}
+
 
 html {
     scroll-behavior: smooth;
